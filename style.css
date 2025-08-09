@@ -16,12 +16,15 @@ header{
     border-radius: 10px;
     margin: auto;
     font-size: 12px;
-    margin-top: 15px;
-    /* position: sticky; */
-    /* top: 20px; */
+    margin-top: 10px;
+    position: sticky; 
+    top: 10px;
+
 }
+ 
 .navbar{
     display: flex;
+    gap: 60px;
     justify-content: space-between;
     align-items: center;
     padding: 15px 20px;
@@ -89,6 +92,15 @@ button.btn{
     border: none;
     border-radius: 10px;
     padding: 18px 28px;
+     transition: all 0.3s ease;
+}
+button.btn:hover{
+    background-color: #faa17b;
+}
+ button.btn:hover i {
+    transform: scale(5);
+  transform: translateX(5px);
+  transition: transform 0.3s ease;
 }
 
 .testinomial{
@@ -678,7 +690,6 @@ span img{
     width: 462px;
     height: 277px;
 }
-/* Hover zoom effect for whole section */
 .case-section,
 .case-section1 {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
@@ -690,7 +701,6 @@ span img{
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
 }
 
-/* Section fade-up animation */
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -702,7 +712,6 @@ span img{
     }
 }
 
-/* Image slide-in from right animation */
 @keyframes slideFromRight {
     from {
         opacity: 0;
@@ -714,7 +723,6 @@ span img{
     }
 }
 
-/* Initially hidden */
 .case-section,
 .case-section1 {
     opacity: 0;
@@ -724,12 +732,11 @@ span img{
     opacity: 0;
 }
 
-/* When visible, fade-up section */
+
 .fade-up {
     animation: fadeUp 0.8s ease forwards;
 }
 
-/* When visible, slide image from right */
 .slide-right {
     animation: slideFromRight 0.8s ease forwards;
     animation-delay: 0.3s; /* start slightly after section */
@@ -867,13 +874,12 @@ span img{
   object-fit: contain;
 }
 
-/* Animation left to right */
 @keyframes scroll-left {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
 
-/* Animation right to left */
+
 @keyframes scroll-right {
   0% { transform: translateX(-50%); }
   100% { transform: translateX(0); }
@@ -963,7 +969,7 @@ span img{
     height: 48px;
     font-size: 12px;
     font-weight: 750;
-    letter-spacing: 1.4;
+    letter-spacing: 1.6;
     color: #1D1E22;
     background-color: #FF8E5E;
     border: none;
@@ -971,6 +977,15 @@ span img{
     margin-bottom: 52px;
     border-radius: 10px;
 }
+.messages5 button:hover{
+    background-color: #faa17b;
+}
+ .messages5 button:hover i {
+    transform: scale(5);
+  transform: translateX(5px);
+  transition: transform 0.3s ease;
+}
+
 
 
 
@@ -1094,119 +1109,6 @@ footer {
 
 .footer-bottom .icons img:hover {
   opacity: 1;
-}
-
-
-
-/* Smooth fade-in on page load */
-@keyframes fadeIn {
-  0% { opacity: 0; transform: translateY(20px); }
-  100% { opacity: 1; transform: translateY(0); }
-}
-
-body {
-  animation: fadeIn 1s ease-in-out;
-}
-
-/* Section fade + slide on load */
-section, .foot-container, .logo, .text1, .foot-container ul, .social-icons {
-  opacity: 0;
-  animation: fadeIn 1s ease-in-out forwards;
-}
-section:nth-child(1) { animation-delay: 0.2s; }
-section:nth-child(2) { animation-delay: 0.4s; }
-section:nth-child(3) { animation-delay: 0.6s; }
-.foot-container { animation-delay: 0.8s; }
-
-/* Hover animation for links */
-a {
-  transition: color 0.3s ease, transform 0.3s ease;
-}
-a:hover {
-  color: #007bff;
-  transform: translateY(-3px);
-}
-
-/* Hover animation for buttons */
-button, .btn {
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-button:hover, .btn:hover {
-  transform: translateY(-3px) scale(1.03);
-}
-
-/* Social icons hover effect */
-.social-icons a {
-  display: inline-block;
-  transition: transform 0.3s ease;
-}
-.social-icons a:hover {
-  transform: rotate(8deg) scale(1.1);
-}
-
-/* Footer logo bounce on hover */
-.logo img {
-  transition: transform 0.4s ease;
-}
-.logo img:hover {
-  transform: scale(1.08) rotate(-2deg);
-}
-
-/* Fade-up animation */
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Slide-in from right animation (for images or text) */
-@keyframes slideFromRight {
-  from {
-    opacity: 0;
-    transform: translateX(100px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
- 
-
-/* Initially hidden states */
-.messages,
-.messages1,
-.messages2,
-.messages3,
-.messages4,
-.messages5 {
-  opacity: 0;
-}
-
-/* Animate when visible */
-.messages.animate,
-.messages1.animate,
-.messages2.animate,
-.messages3.animate,
-.messages4.animate,
-.messages5.animate {
-  animation: fadeUp 0.8s ease forwards;
-}
-
-/* Hover effect for all message sections */
-.messages:hover,
-.messages1:hover,
-.messages2:hover,
-.messages3:hover,
-.messages4:hover,
-.messages5:hover {
-  transform: translateY(-8px) scale(1.02);
-  transition: transform 0.3s ease;
 }
 
 

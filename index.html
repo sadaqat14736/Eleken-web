@@ -31,7 +31,7 @@
         <div class="navbar-toggle" id="hamburger">&#9776;</div>
     </nav>
 </header>
-
+             
 
     <section class="hero-section">
         <div class="hero-content">
@@ -96,7 +96,7 @@
                 <p>Eleken has 80+ UI/UX designers battle-tested in SaaS product design. You won't have to guess if we're the right choice; we offer a 3-day FREE trial so you can see us in action before signing the contract.</p>
             </div>
         </div>
-    </section>
+</section>                                  
 
     <section class="features-block2">
         <div class="top-row-block3">
@@ -235,7 +235,7 @@
         </p>
     </section>
 
-     <section class="testinomial2">
+    <section class="testinomial2">
         <div class="testinomial2-content">
             <p><i class="fa-solid fa-quote-left"></i></p>
             <h2>They are not waiting to be told how to design something, they perform their own research of the topic and dive into the matter completely which results into great outcomes.</h2>
@@ -249,7 +249,7 @@
         </div>
     </section>
 
-     <section class="messages4">
+    <section class="messages4">
         <h2>We value our partnerships</h2>
         <p>   We have a proven track record of creating successful products across many industries. Our expertise in designing SaaS applications makes us an ideal partner for SaaS companies.
         </p>
@@ -296,7 +296,7 @@
   <p>SaaS companies added Eleken's UI/UX designers to their product development teams</p>
     </section>
 
-     <div class="icon-card2" >
+    <div class="icon-card2" >
         <p class="card-text1">“Eleken is a place for UI/UX designers who love SaaS design and product development. We hire people who enjoy solving problems, have a high degree of autonomy, and can add value to our clients' product teams.”</p>
         <div class="image-card1">
             <img src="./assets/card section2 img.webp" alt="">
@@ -308,9 +308,9 @@
                 <img src="./assets/testinomial text2.svg" alt="" style="color: #1D1E22;">
             </div>
         </div>
-      </div>
+    </div>
 
-       <section class="messages5">
+    <section class="messages5">
         <h2>Do we seem like a good fit?</h2>
         <p> Try working with us for three days at no cost.</p>
         <button>Book a FREE trial  <i class="fa-solid fa-arrow-right"></i></button>
@@ -440,17 +440,12 @@
 
     <script>
  
-
-// Elements to animate
 const sections = document.querySelectorAll('.case-section, .case-section1');
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            // Add fade-up to section
             entry.target.classList.add('fade-up');
-
-            // Find image inside this section and animate it
             const img = entry.target.querySelector('img');
             if (img) {
                 img.classList.add('slide-right');
