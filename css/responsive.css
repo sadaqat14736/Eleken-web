@@ -1,14 +1,14 @@
-header {
+ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 12px 16px;
-  position: relative;
   background: black;
+  /* position: relative; */
 }
 
 .logo img {
-  height: 28px; /* maintain logo size */
+  /* height: 28px;  */
   width: auto;
 }
 
@@ -19,84 +19,21 @@ header {
 
 .navbar-toggle {
   display: none;
-  font-size: 26px; /* maintain icon size */
+  font-size: 26px; 
   cursor: pointer;
   color: white;
   z-index: 1001;
 }
-
-/*  
-@media (max-width: 768px) {
-  header {
-    margin-bottom: 100px;  
-  }
-
-  .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    width: 100%;
-  }
-
-  .navbar .button {
-    display: none;
-  }
- 
-  .navbar-toggle {
-    display: block;
-  }
-
   
-  .navItems {
-    display: none;
-    flex-direction: column;
-    background-color: black;
-    width: 100%;
-    position: absolute;
-    top: 100%; 
-    left: 0;
-    padding: 15px 20px;
-    text-align: left;
-    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
-    animation: slideDown 0.3s ease forwards;
-  }
-
-  
-  .navItems.show {
-    display: flex;
-  }
-
-  .navItems ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .navItems ul li a {
-    color: white;
-    font-size: 14px;
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-
-  .navItems ul li a:hover {
-    color: #ff9800;
-  } */
-
-
 
   @media (max-width: 768px) {
   html, body {
-    overflow-x: hidden; /* remove horizontal scroll */
+    overflow-x: hidden;  
   }
 
   header {
     margin-bottom: 100px;
-    width: 100%; /* ensure no overflow */
+    width: 100%;  
   }
 
   .navbar {
@@ -209,6 +146,16 @@ button.btn:hover {
   transform: translateY(-2px); 
   cursor: pointer;
 } 
+.btns{
+  width: 200px;
+  /* display: block; */
+  /* flex-wrap: wrap; */
+  height: auto;
+  font-size: 12px;
+  padding: 12px 0px;
+  
+  transition: all 0.3s ease; 
+}
 }
 
  
@@ -741,9 +688,9 @@ button.btn:hover {
   .foot-container,
   .footer-bottom {
     width: 100%;
-    max-width: 480px;
+    /* max-width: 480px; */
     padding: 30px 20px;
-    margin: 0 auto;
+    margin: 10px;
     box-sizing: border-box;
   }
 
@@ -901,7 +848,7 @@ button.btn:hover{
   }
 }
 
-/* Slide-in from right animation (for images or text) */
+ 
 @keyframes slideFromRight {
   from {
     opacity: 0;
@@ -945,7 +892,4 @@ button.btn:hover{
   transform: translateY(-8px) scale(1.02);
   transition: transform 0.3s ease;
 }
-
-
- 
 }

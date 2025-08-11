@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="responsive.css">
+    <title>Team Extension</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
@@ -13,31 +13,135 @@
     <header>
     <nav class="navbar"> 
         <div class="logo">
-            <img src="./assets/logo.svg" alt="">
+           <a href="home.html"><img src="./assets/logo.svg" alt=""></a>
         </div>
         <div class="navItems" id="navItems">
             <ul>
                 <li><a href="#">CASE STUDIES</a></li>
-                <li><a href="#">SERVICES</a></li>
+                <li id="services-link" ><a href="#">SERVICES</a></li>
                 <li><a href="#">PRICING</a></li>
                 <li><a href="#">ABOUT</a></li>
-                <li><a href="#">RESOURCES</a></li>
+                <li id="services-link1"><a href="#">RESOURCES</a></li>
             </ul>
         </div>
         <div class="button">
-            <button>CONTACT US</button>
+            <a href="contact.html"> <button>CONTACT US</button></a>
         </div>
 
         <div class="navbar-toggle" id="hamburger">&#9776;</div>
     </nav>
-</header>
+    </header>
+
+    <div id="service-model" class="model">
+        <div class="model-content">
+            <div class="model-left">
+                <div class="left-content">
+                    <p>How Eleken Works</p>
+                    <img src="./assets/book.webp" alt="">
+                    <a href="#">Download ebook <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="model-right">
+                <div class="model-link">
+                    <h4>Services</h4>
+                        <a href="#">Design from scratch (MVP)</a> 
+                       <a href="#">Product redesign</a> 
+                        <a href="#">Team extension</a> 
+                    </ul>
+                </div>
+                <div class="model-link">
+                    <h4>Approach</h4>
+                        <a href="#">SaaS design</a>
+                        <a href="">UI/UX design services</a>
+                        <a href="">Web design</a>
+                        <a href="">UI/UX audit</a>
+                        <a href="">Mobile design</a>
+                        <a href="">Design system</a>
+                </div>
+                <div class="model-link">
+                    <h4>SaaS Industries</h4>
+                         <a href="">Sales</a></li>
+                         <a href="">Fintech</a></li>
+                        <a href="">Healthcare</a> </li>
+                        <a href="">Marketing</a></li>
+                        <a href="">Data</a></li>
+                        <a href="">Geoservice</a></li>
+                        <a href="">Developer-focused</a></li>
+                        <a href="">AI</a>
+                </div>
+                
+                 
+            </div>
+        </div>
+    </div>
+
+    <div id="service-model1" class="model1">
+        <div class="model-content">
+            <div class="model-left1">
+                <div class="left-content1">
+                    <p>Features</p>
+                    
+                    <a href="#"><i class="fa-solid fa-arrow-right"> </i>To redesign or not to redesign</a>
+                    <a href="#"><i class="fa-solid fa-arrow-right"></i>Top 3 UX audit report examples</a>
+                    <a href="#"><i class="fa-solid fa-arrow-right"></i>How to find a designer for SaaS?</a>
+                    <a href="#"><i class="fa-solid fa-arrow-right"></i>How to build a minimum viable product</a>
+                </div>
+            </div>
+
+            <div class="model-right">
+
+                <div class="model-link">
+                     <div class="link1">
+                        <div class="icone">
+                             <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <div class="txt">
+                            <h3>Email  courses</h3>
+                            <p>A place for SaaS founders to master design fundamentals in 7 days</p>
+                        </div>
+                     </div>
+                     <div class="link1">
+                        <div class="icone">
+                            <img src="" alt="">
+                        </div>
+                        <div class="txt">
+                            <h3>eBook</h3>
+                            <p>A comprehensive sourse of UI/UX wisdom to grow your bussiness</p>
+                        </div>
+                     </div>
+                </div>
+                <div class="model-link">
+                     <div class="link1">
+                        <div class="icone">
+                            <img src="" alt="">
+                        </div>
+                        <div class="txt">
+                            <h3>Blog</h3>
+                            <p>A selection of fresh insights from the front lines of product design</p>
+                        </div>
+                     </div>
+                     <div class="link1">
+                        <div class="icone">
+                            <img src="" alt="">
+                        </div>
+                        <div class="txt">
+                            <h3>Story</h3>
+                            <p>How to chose a UI/UX design Agency</p>
+                        </div>
+                     </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
              
 
     <section class="hero-section">
         <div class="hero-content">
             <h1>Time to expand? Grow your SaaS with a top design team</h1>
             <p>If you need exceptional design talent to help you grow your product, you've found them.</p>
-            <button class="btn"><strong> Scale your team </strong><i class="fa-solid fa-arrow-right"></i></button>
+          <a href="contact.html"><button class="btn"><strong> Scale your team </strong><i class="fa-solid fa-arrow-right"></i></button></a>
         </div>
     </section>
 
@@ -265,6 +369,10 @@
       <img src="./assets/cp5.svg" alt="Logo">
       <img src="./assets/cp6.svg" alt="Logo">
       <img src="./assets/cp7.svg" alt="Logo">
+       <img src="./assets/cp8.svg" alt="Logo">
+      <img src="./assets/cp9.svg" alt="Logo">
+      <img src="./assets/cp10.svg" alt="Logo">
+      <img src="./assets/cp11.svg" alt="Logo">
     </div>
   </div>
 
@@ -313,7 +421,7 @@
     <section class="messages5">
         <h2>Do we seem like a good fit?</h2>
         <p> Try working with us for three days at no cost.</p>
-        <button>Book a FREE trial  <i class="fa-solid fa-arrow-right"></i></button>
+       <a href="contact.html"><button style="cursor: pointer;">Book a FREE trial  <i class="fa-solid fa-arrow-right"></i></button></a>
     </section>
 
     <footer>
@@ -321,7 +429,7 @@
             <div class="logo-side">
 
                 <div class="logo">
-                    <img src="./assets/logo.svg" alt="">
+                    <a href="home.html"><img src="./assets/logo.svg" alt="" style="cursor: pointer;"></a>
                 </div>
 
                 <div class="text1">
@@ -342,7 +450,7 @@
                 <div class="links-side-top">
                     <div class="link1">
                         <h4>Services</h4>
-                        <p>Design from scratch</p>
+                     <a href="https://www.eleken.co/engagement/mvp-design-for-saas" style="text-decoration: none;"><p>Design from scratch</p></a>   
                         <p>Product redesign</p>
                         <p>Team extension</p>
                     </div>
@@ -438,64 +546,8 @@
         </div>
     </footer>
 
-    <script>
- 
-const sections = document.querySelectorAll('.case-section, .case-section1');
+   
+<script src="app.js"></script> 
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('fade-up');
-            const img = entry.target.querySelector('img');
-            if (img) {
-                img.classList.add('slide-right');
-            }
-        }
-    });
-}, { threshold: 0.2 });
-
-sections.forEach(sec => observer.observe(sec));
-
-
-
-
-
-
-
-document.addEventListener('DOMContentLoaded', function() {
-  const elements = document.querySelectorAll('.messages, .messages1, .messages2, .messages3, .messages4, .messages5');
-  
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('animate');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.2 });
-
-  elements.forEach(el => observer.observe(el));
-});
-
-const hamburger = document.getElementById("hamburger");
-const navItems = document.getElementById("navItems");
-
-hamburger.addEventListener("click", () => {
-  navItems.classList.toggle("show");
-
-  // Toggle icon
-  if (navItems.classList.contains("show")) {
-    hamburger.innerHTML = "&times;"; // close icon
-  } else {
-    hamburger.innerHTML = "&#9776;"; // menu icon
-  }
-});
-
-
-    </script>
-
-
- 
-    
 </body>
 </html>
